@@ -10,7 +10,7 @@ https://github.com/royfrankly/biblioteca-esis-apk/releases/latest/download/bibli
 
 Página de releases: https://github.com/royfrankly/biblioteca-esis-apk/releases/latest
 
-La versión actual es **v1.2.0**: incluye el código QR y el logotipo institucional.
+La versión actual es **v1.4.0**: logo como icono de Android y en el encabezado, reportes PDF con QR y logotipo, y opción para guardar la URL y el token del VPS en el dispositivo.
 
 ## Instalación en Android
 
@@ -32,6 +32,7 @@ Si ya tenías instalada una versión anterior firmada con otra clave, desinstál
 5. Expande un libro y pulsa **Ver ficha** para abrir `DetallePage`; allí está **Generar ficha PDF**.
 6. La ficha incluye un código QR con el `id_libro`; escáneal para comprobar que coincide con el campo **Código**.
 7. Los reportes muestran el logotipo institucional en el encabezado (o al inicio de la ficha).
+8. Si marcas **Guardar credenciales en este dispositivo**, la URL y el token se restauran automáticamente al abrir la app. Si no marcas la casilla, se borran.
 
 El token se solicita en tiempo de ejecución: **no está incluido en el APK ni en los reportes**.
 
