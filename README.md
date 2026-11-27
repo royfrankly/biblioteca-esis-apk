@@ -1,10 +1,14 @@
-# Biblioteca ESIS — APK v1.0.0
+# Biblioteca ESIS — APK
 
 APK de liberación de la app **Biblioteca ESIS** (Guías 07 y 08 de Ingeniería Web y Aplicaciones Móviles, UNJBG).
 
 ## Descarga
 
-Descarga `biblioteca_esis-v1.0.0.apk` desde la sección **Releases** de este repositorio.
+Versión actual: **v1.1.0** (incluye el código QR en la ficha).
+
+Descarga directa: https://github.com/royfrankly/biblioteca-esis-apk/releases/download/v1.1.0/biblioteca_esis-v1.1.0.apk
+
+También disponible en la sección **Releases**.
 
 ## Instalación en Android
 
@@ -24,6 +28,7 @@ Si ya tenías instalada una versión anterior firmada con otra clave, desinstál
    - **Reporte por categoría**
    - **Reporte estadístico**
 5. Expande un libro y pulsa **Ver ficha** para abrir `DetallePage`; allí está **Generar ficha PDF**.
+6. La ficha incluye un código QR con el `id_libro`; escáneal para comprobar que coincide con el campo **Código**.
 
 El token se solicita en tiempo de ejecución: **no está incluido en el APK ni en los reportes**.
 
